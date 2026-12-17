@@ -1,4 +1,14 @@
-Hello there! My name is Selin and I am currently a 4th-year Electrical-Electronics Engineering student at Abdullah Gül University. To sum, every project I did/am doing for my courses are:
+Hello there! My name is Selin and I am currently a 4th-year Electrical-Electronics Engineering student at Abdullah Gül University. To sum up, all the projects I did/am doing for my courses are:
+## 26-27 Fall Semester (Current):
+  - Micro and Nano-Scale System Design Capsule
+      * Synthesis of Carbon Dots With Microwave-Heated Lemon Juice
+   
+      * Simulation of Dopant Diffusion in Silicon: Analytical and Numerical Analysis of Junction Depth in Predeposition and Drive-in Processes  
+  - Optics and Photonics
+      * RGB Laser Projection Display
+
+## 2026 Summer Internship:
+
 ## 25-26 Spring Semester:
   - Biomedical System Design Capsule
       * [Explainable Cervical Cell Classification: A Comparison of Preprocessing-Enhanced Machine Learning and Deep Learning Approach with Grad-CAM using SIPaKMeD](https://github.com/selnisa/Biomedical-System-Design-Capsule-Project/blob/main/README.md)
