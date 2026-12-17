@@ -1,5 +1,7 @@
 Hello there! My name is Selin and I am currently a 4th-year Electrical-Electronics Engineering student at Abdullah Gül University. To sum up, all the projects I did/am doing for my courses are:
-## 26-27 Fall Semester (Current):
+## Graduation Project (Ongoing):
+  - RF Strain Sensor Design
+## 26-27 Fall Semester (Ongoing):
   - Micro and Nano-Scale System Design Capsule
       * Synthesis of Carbon Dots With Microwave-Heated Lemon Juice
    
